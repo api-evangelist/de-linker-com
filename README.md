@@ -107,6 +107,12 @@ Linked-data contexts for the provider's vocabulary.
 
 - [De Linker Com Context](https://apis.io/jsonld/de-linker-com/de-linker-com-context/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Linker Technology Eu Bess Grid Compliance Api Openapi Overlay](https://apis.io/overlays/de-linker-com/de-linker-com-eu-bess-grid-compliance-api-openapi-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -136,18 +142,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.7** — developing · rubric 0.30.0 · scored 2026-12-06
+**Kin Score 45.0** — developing · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.3 |
-| Contract quality | 58.8 |
-| Contract governance | 80.9 |
-| Operational transparency | 9.5 |
+| Discoverability | 56.7 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 27.7 |
+| Access clarity | 34.2 |
 
-**Agent readiness 30.5** — agent-ready
+**Agent readiness 27.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -158,12 +164,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | flavored (partial credit) |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -173,10 +179,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.5** — Energy & Utilities
 
