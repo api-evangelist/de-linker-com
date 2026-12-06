@@ -64,21 +64,54 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Linker Technology GmbH, operating the de-linker.com domain, supplies solar inverters, lithium‑iron‑phosphate battery storage solutions and related accessories across residential, commercial and utility markets. Based in Germany, the company aggregates products from brands such as GoodWe, Pylontech, SAJ and Chint, offering integrated systems, monitoring, EV chargers and support services. Their public engineering feed provides detailed specifications and compatibility data for inverter and battery models, enabling developers and installers to access up‑to‑date product information via a JSON API.
+Linker Technology GmbH (Barleben, Germany; de-linker.com) supplies European commercial and industrial (C&I) battery energy storage, solar inverters and related equipment from brands such as GoodWe, Pylontech, SAJ and Chint. It publishes two keyless, read-only engineering APIs. The EU C&I BESS Grid Compliance API (OpenAPI 3.0.3, with a Streamable HTTP MCP server) covers 30 kW to 5 MWh systems -- VDE-AR-N 4105/4110 grid-connection thresholds and Germany, Austria, Switzerland and Denmark rules, EU CN 2026 customs codes and ADR transport classification, C&I OEM datasheet specs, and inverter-battery compatibility. The Engineering Feed is a JSON feed of inverter and battery model specifications and compatibility references.
 
-**Areas:** Energy · Solar · Storage · Inverters · Batteries
+**Areas:** Energy · Solar · Storage · Inverters · Batteries · Battery Energy Storage · Grid Compliance · Regulatory · MCP
 
 ## Linker Technology on APIs.io
 
 Everything profiled for Linker Technology is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/de-linker-com/](https://apis.io/providers/de-linker-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (6)
 
 - [Engineering Feed](https://apis.io/apis/de-linker-com/engineering-feed/) — Keyless JSON feed providing specifications and compatibility data for solar inverter and battery storage models.
+- [Linker Technology Commercial Catalog API](https://apis.io/apis/de-linker-com/de-linker-com-commercial-catalog-api/) — Commercial 30 kW - 5 MWh OEM equipment specifications and PDF citations
+- [Linker Technology Compatibility API](https://apis.io/apis/de-linker-com/de-linker-com-compatibility-api/) — Two-way OEM inverter-battery compatibility and mandatory meter/STS requirements
+- [Linker Technology Customs & ADR API](https://apis.io/apis/de-linker-com/de-linker-com-customs-adr-api/) — EU CN 2026 tariff codes and ADR dangerous-goods transport classifications
+- [Linker Technology Grid Compliance API](https://apis.io/apis/de-linker-com/de-linker-com-grid-compliance-api/) — European DACH & Denmark C&I BESS grid-connection rules and German VDE thresholds
+- [Linker Technology System API](https://apis.io/apis/de-linker-com/de-linker-com-system-api/) — Health and capability status endpoints
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Linker Technology Agentic Access](https://apis.io/agentic-access/de-linker-com/de-linker-com-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [CommercialProductsResponse](https://apis.io/schemas/de-linker-com/de-linker-com-commercial-products-response/)
+- [CompatibilityResponse](https://apis.io/schemas/de-linker-com/de-linker-com-compatibility-response/)
+- [CustomsAdrResponse](https://apis.io/schemas/de-linker-com/de-linker-com-customs-adr-response/)
+- [GridStandardsResponse](https://apis.io/schemas/de-linker-com/de-linker-com-grid-standards-response/)
+- [HealthResponse](https://apis.io/schemas/de-linker-com/de-linker-com-health-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [De Linker Com Context](https://apis.io/jsonld/de-linker-com/de-linker-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Linker Technology API Rules](https://apis.io/rules/de-linker-com/de-linker-com-rules/)
 
 #### Security (2)
 
@@ -93,6 +126,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://de-linker.com)
 - [Documentation](https://de-linker.com/llms.txt)
+- [Getting started](https://de-linker.com/solar-panels-without-battery/)
 - [API reference](https://de-linker.com/wp-json/linker/v1/engineering-feed)
 - [Sign up](https://de-linker.com/my-account/register/)
 - [Support](https://de-linker.com/services-support/)
@@ -102,29 +136,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 22.1** — emerging · rubric 0.30.0 · scored 2026-11-30
+**Kin Score 46.7** — developing · rubric 0.30.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 0.0 |
-| Contract governance | 16.4 |
+| Discoverability | 73.3 |
+| Contract quality | 58.8 |
+| Contract governance | 80.9 |
 | Operational transparency | 9.5 |
-| Developer ergonomics | 23.8 |
+| Developer ergonomics | 35.7 |
 | Access clarity | 27.7 |
 
-**Agent readiness 8.3** — agent-aware
+**Agent readiness 30.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
