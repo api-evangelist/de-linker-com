@@ -107,6 +107,12 @@ Linked-data contexts for the provider's vocabulary.
 
 - [De Linker Com Context](https://apis.io/jsonld/de-linker-com/de-linker-com-context/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Linker Technology Eu Bess Grid Compliance Api Openapi Overlay](https://apis.io/overlays/de-linker-com/de-linker-com-eu-bess-grid-compliance-api-openapi-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
