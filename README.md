@@ -75,11 +75,11 @@ Everything profiled for Linker Technology is published on APIs.io rather than in
 ### APIs (6)
 
 - [Engineering Feed](https://apis.io/apis/de-linker-com/engineering-feed/) — Keyless JSON feed providing specifications and compatibility data for solar inverter and battery storage models.
-- [Linker Technology Commercial Catalog API](https://apis.io/apis/de-linker-com/de-linker-com-commercial-catalog-api/) — Commercial 30 kW - 5 MWh OEM equipment specifications and PDF citations
-- [Linker Technology Compatibility API](https://apis.io/apis/de-linker-com/de-linker-com-compatibility-api/) — Two-way OEM inverter-battery compatibility and mandatory meter/STS requirements
-- [Linker Technology Customs & ADR API](https://apis.io/apis/de-linker-com/de-linker-com-customs-adr-api/) — EU CN 2026 tariff codes and ADR dangerous-goods transport classifications
-- [Linker Technology Grid Compliance API](https://apis.io/apis/de-linker-com/de-linker-com-grid-compliance-api/) — European DACH & Denmark C&I BESS grid-connection rules and German VDE thresholds
-- [Linker Technology System API](https://apis.io/apis/de-linker-com/de-linker-com-system-api/) — Health and capability status endpoints
+- [EU C&I BESS Grid Compliance API - Commercial OEM Catalog](https://apis.io/apis/de-linker-com/de-linker-com-commercial-catalog-api/) — Commercial 30 kW - 5 MWh OEM equipment specifications and PDF citations
+- [EU C&I BESS Grid Compliance API - Inverter-Battery Compatibility](https://apis.io/apis/de-linker-com/de-linker-com-compatibility-api/) — Two-way OEM inverter-battery compatibility and mandatory meter/STS requirements
+- [EU C&I BESS Grid Compliance API - CN 2026 Customs & ADR](https://apis.io/apis/de-linker-com/de-linker-com-customs-adr-api/) — EU CN 2026 tariff codes and ADR dangerous-goods transport classifications
+- [EU C&I BESS Grid Compliance API - Grid Connection Standards](https://apis.io/apis/de-linker-com/de-linker-com-grid-compliance-api/) — European DACH & Denmark C&I BESS grid-connection rules and German VDE thresholds
+- [EU C&I BESS Grid Compliance API - Health](https://apis.io/apis/de-linker-com/de-linker-com-system-api/) — Health and capability status endpoints
 
 ### Published properties
 
@@ -106,12 +106,6 @@ The data models the API reads and writes.
 Linked-data contexts for the provider's vocabulary.
 
 - [De Linker Com Context](https://apis.io/jsonld/de-linker-com/de-linker-com-context/)
-
-#### Overlays (1)
-
-OpenAPI overlays, including conversational phrasing for each operation.
-
-- [Linker Technology Eu Bess Grid Compliance Api Openapi Overlay](https://apis.io/overlays/de-linker-com/de-linker-com-eu-bess-grid-compliance-api-openapi-overlay/)
 
 #### Governance rules (1)
 
@@ -142,34 +136,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.0** — developing · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 22.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 56.7 |
-| Contract quality | 53.5 |
-| Contract governance | 79.1 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 35.7 |
-| Access clarity | 34.2 |
+| Discoverability | 75.0 |
+| Contract quality | 0.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 27.7 |
 
-**Agent readiness 27.6** — agent-aware
+**Agent readiness 8.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
-| Agentic Access | unknown |
+| Spec Presence | — |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | flavored (partial credit) |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -179,6 +173,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.5** — Energy & Utilities
 
